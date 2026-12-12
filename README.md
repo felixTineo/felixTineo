@@ -30,12 +30,11 @@ I design backend systems and help teams modernize platforms that are already tak
 | [Real estate CRM & ERP](https://felixtineo.com/blog/crm-erp-real-estate-leadership) | Led the integration of property, client, and operations workflows into a system serving **2,000+ users**. |
 | [Rewards social network](https://felixtineo.com/blog/serverless-cloud-architecture-social-network-aws) | Designed an AWS serverless architecture with asynchronous processing and a transactional rewards wallet. |
 
-## Code, writing & Cynical Valley
+## Code & writing
 
 - [vibe-to-production](https://github.com/felixTineo/vibe-to-production) · A production checklist, an `AGENTS.md` template, and prompts for AI-assisted development.
 - [rust-vs-python](https://github.com/felixTineo/rust-vs-python) · A small experiment comparing execution speed in Rust and Python.
 - [One charge, four tickets](https://felixtineo.com/blog/one-charge-four-tickets-payment-webhook-idempotency) · What repeated payment notifications taught me about choosing an idempotency key.
 - [Integrating LLMs into enterprise workflows](https://felixtineo.com/blog/integrating-llms-business-workflows) · Where LLMs fit into workflows with existing controls and human review.
-- [Cynical Valley · The Knight Capital error](https://felixtineo.com/video/knight-capital.mp4) · A short episode in Spanish about a software rollout that went wrong.
 
 [Article archive](https://felixtineo.com/blog) · [Technical advisory](https://felixtineo.com/technical-advisory)
