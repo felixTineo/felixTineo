@@ -33,8 +33,8 @@ I design backend systems and help teams modernize platforms that are already tak
 ## Code & writing
 
 - [vibe-to-production](https://github.com/felixTineo/vibe-to-production) · A production checklist, an `AGENTS.md` template, and prompts for AI-assisted development.
+- [ticket-idempotency](https://github.com/felixTineo/ticket-idempotency) · Zero-dependency Node.js + SQLite experiment comparing three payment webhook idempotency strategies ([article](https://felixtineo.com/blog/one-charge-four-tickets-payment-webhook-idempotency)).
 - [rust-vs-python](https://github.com/felixTineo/rust-vs-python) · A small experiment comparing execution speed in Rust and Python.
-- [One charge, four tickets](https://felixtineo.com/blog/one-charge-four-tickets-payment-webhook-idempotency) · What repeated payment notifications taught me about choosing an idempotency key.
 - [Integrating LLMs into enterprise workflows](https://felixtineo.com/blog/integrating-llms-business-workflows) · Where LLMs fit into workflows with existing controls and human review.
 
 [Article archive](https://felixtineo.com/blog) · [Technical advisory](https://felixtineo.com/technical-advisory)
